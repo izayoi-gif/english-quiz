@@ -6,7 +6,7 @@ const fields=[...document.querySelectorAll(".answer")];
 const feedbacks=[...document.querySelectorAll(".answer-feedback")];
 
 // 各問題の正解。問題を変更するときは、ここも変更してください。
-const correctAnswers=["agree","agree","agree","agree","agree"];
+const correctAnswers=["agree","oppose","advice","tips","discuss"];
 let startedAt=null;
 let clock=null;
 
