@@ -49,10 +49,10 @@ submitButton.addEventListener("click",()=>{
     field.classList.toggle("incorrect",!ok);
     if(ok){
       count++;
-      feedbacks[index].textContent="正解です！";
+      feedbacks[index].textContent="◯";
       feedbacks[index].style.color="#278343";
     }else{
-      feedbacks[index].innerHTML=`不正解です。正解：<span class="correct-label">${correctAnswers[index]}</span>`;
+      feedbacks[index].innerHTML=`☓　正解：<span class="correct-label">${correctAnswers[index]}</span>`;
       feedbacks[index].style.color="#c62828";
     }
     field.disabled=true;
